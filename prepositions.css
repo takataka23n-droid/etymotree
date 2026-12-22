@@ -1,0 +1,50 @@
+.pp-shell {max-width:1120px;margin:auto;display:grid;gap:1rem}
+.pp-head {padding:1.4rem 1.5rem;border-radius:1.25rem;background:var(--bg-elevated);border:1px solid var(--border)}
+.pp-kicker {color:var(--accent);font-size:.79rem;font-weight:800;letter-spacing:.12em}
+.pp-head h2 {font-size:clamp(1.5rem,4.5vw,2.35rem);margin:.3rem 0 .45rem}
+.pp-head p,.pp-foot {color:var(--text-muted);margin:0}
+.pp-controls,.pp-card {padding:1rem;border:1px solid var(--border);border-radius:1rem;background:var(--bg-elevated);min-width:0}
+.pp-group {display:flex;align-items:baseline;flex-wrap:wrap;gap:.42rem;margin-bottom:.65rem}
+.pp-group:last-child {margin-bottom:0}
+.pp-group strong {font-size:.86rem;min-width:5.1rem;color:var(--text-muted)}
+.pp-shell button {border:1px solid var(--border);background:var(--bg-subtle);color:var(--text);border-radius:.62rem;padding:.46rem .7rem;min-height:40px;font-size:.88rem;font-weight:650;cursor:pointer}
+.pp-shell button[aria-pressed="true"] {color:white;background:#4f46e5;border-color:#4f46e5}
+.pp-shell button:focus-visible,.pp-shell input:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+.pp-compare {align-items:center}
+.pp-compare label {font-weight:700}
+.pp-compare input {accent-color:var(--accent);width:1.05rem;height:1.05rem;vertical-align:middle;margin:0 .23rem 0 0}
+.pp-compare select {border:1px solid var(--border);border-radius:.55rem;background:var(--bg-subtle);color:var(--text);font:inherit;padding:.4rem}
+.pp-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+.pp-grid.is-comparing {grid-template-columns:repeat(2,minmax(0,1fr))}
+.pp-card {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1rem;align-items:start}
+.is-comparing .pp-card {grid-template-columns:minmax(0,1fr)}
+.pp-card h3 {font-size:1.57rem;line-height:1.1;margin:.12rem 0 .28rem}
+.pp-card .pp-core {font-weight:750;margin:0 0 .65rem}
+.pp-diagram {width:100%;display:block;max-height:260px;background:var(--bg-subtle);border-radius:.7rem}
+.pp-diagram .geo {fill:var(--bg-elevated);stroke:var(--text-light);stroke-width:2}
+.pp-diagram .open {fill:none;stroke:var(--text-light);stroke-width:2.4;stroke-linecap:round}
+.pp-diagram .focus {fill:var(--accent);stroke:var(--bg-elevated);stroke-width:2}
+.pp-diagram .trail {stroke:var(--accent);fill:none;stroke-width:2.5;stroke-linecap:round}
+.pp-diagram .trail.dash {stroke-dasharray:5 6;opacity:.7}
+.pp-diagram .goal {stroke:var(--accent);fill:none;stroke-width:2;opacity:.65}
+.pp-diagram text {fill:var(--text-muted);font-size:13px;text-anchor:middle;font-weight:700}
+.pp-transport {display:flex;gap:.55rem;align-items:center;margin-top:.55rem}
+.pp-transport input {flex:1;min-width:0;accent-color:var(--accent)}
+.pp-prompt {color:var(--text-muted);margin:0 0 .65rem;font-size:.92rem}
+.pp-example {border-top:1px solid var(--border);padding:.65rem 0 0;margin:.64rem 0 0}
+.pp-example strong,.pp-example span {display:block}
+.pp-example small {font-size:.76rem;color:var(--text-muted);display:block}
+.pp-example b {color:var(--accent)}
+.pp-foot {font-size:.87rem;padding:0 .2rem}
+@media(max-width:660px){.pp-card,.pp-grid.is-comparing{grid-template-columns:minmax(0,1fr)}.pp-head,.pp-controls,.pp-card{padding:.85rem}.pp-group strong{width:100%}.pp-shell button{min-height:44px}}
+.rr-toolbar {display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+.rr-toolbar input,.rr-toolbar select {color:var(--text);background:var(--bg-subtle);border:1px solid var(--border);border-radius:.55rem;padding:.52rem .7rem;min-height:44px;font:inherit;max-width:100%}
+.rr-toolbar input {min-width:0;flex:1 1 13rem}
+.rr-result {margin:.6rem 0 0;color:var(--text-muted);font-size:.88rem}
+.rr-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:.75rem}
+.pp-shell .rr-entry {display:flex;flex-direction:column;text-align:left;gap:.25rem;padding:.82rem 1rem;min-height:117px;background:var(--bg-elevated);border-radius:.85rem}
+.rr-entry:hover {border-color:var(--accent);background:var(--bg-subtle)}
+.rr-entry strong {font-size:1.12rem;color:var(--accent)}
+.rr-entry small {color:var(--text-muted);font-size:.83rem;overflow-wrap:anywhere}
+.rr-see {font-size:.76rem;color:var(--text-muted);margin-top:auto}
+@media(max-width:700px){.nav-tabs{flex-wrap:wrap;border-radius:1rem;flex:1 0 100%;order:3}.nav-tab{min-height:40px;white-space:normal;padding:.36rem .58rem;font-size:.78rem}}
